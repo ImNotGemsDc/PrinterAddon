@@ -7,7 +7,6 @@ import meteordevelopment.meteorclient.settings.EnumSetting;
 import meteordevelopment.meteorclient.settings.IntSetting;
 import meteordevelopment.meteorclient.settings.Setting;
 import meteordevelopment.meteorclient.settings.SettingGroup;
-import meteordevelopment.meteorclient.systems.modules.Categories;
 import meteordevelopment.meteorclient.systems.modules.Module;
 import meteordevelopment.meteorclient.utils.Utils;
 import meteordevelopment.meteorclient.utils.player.Rotations;
@@ -56,7 +55,7 @@ public class LitematicaPrinter extends Module {
     private int timer;
 
     public LitematicaPrinter() {
-        super(Categories.World, "litematica-printer", "Builds the loaded schematic using Litematica's Easy Place.");
+        super(PrinterAddon.CATEGORY, "litematica-printer", "Builds the loaded schematic using Litematica's Easy Place. By ImNot_GemsDc");
     }
 
     @Override
