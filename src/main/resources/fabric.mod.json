@@ -3,8 +3,11 @@
   "id": "meteor-printer",
   "version": "${version}",
   "name": "Meteor Printer",
-  "description": "Litematica printer",
-  "authors": ["user"],
+  "description": "Litematica printer by ImNot_GemsDc",
+  "authors": ["ImNot_GemsDc"],
+  "contact": {
+    "homepage": "https://github.com/ImNotGemsDc/PrinterAddon"
+  },
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
