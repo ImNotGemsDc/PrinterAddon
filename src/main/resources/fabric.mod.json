@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "meteor-printer",
+  "version": "${version}",
+  "name": "Meteor Printer",
+  "description": "Litematica printer",
+  "authors": ["user"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.printer.addon.PrinterAddon"]
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.11",
+    "meteor-client": "*"
+  },
+  "recommends": {
+    "litematica": "*"
+  }
+}
